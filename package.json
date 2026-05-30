@@ -1,0 +1,12 @@
+{
+  "name": "calculator-app",
+  "private": true,
+  "scripts": {
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npx vite",
+    "dev": "npx concurrently -n server,client -c cyan,magenta \"npm run dev:server\" \"npm run dev:client\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
